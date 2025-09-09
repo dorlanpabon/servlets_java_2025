@@ -1,0 +1,4 @@
+com\tuyweb\web_login\resources\JakartaEE10Resource.class
+com\tuyweb\web_login\Login.class
+com\tuyweb\web_login\JakartaRestConfiguration.class
+com\tuyweb\web_login\Register.class
